@@ -1,1 +1,2 @@
 Welcome to the esp-oled-thing wiki!
+ESP8266 based thing with an 0.96" OLED display, goal of this project is to create a self contained unit with a display and sensors for a very low total assembled cost.
